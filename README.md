@@ -1,6 +1,6 @@
 <!-- ================= HEADER ================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=210&color=0:07090e,50:161e31,100:00f0ff&text=RAPDING&fontColor=FFFFFF&fontSize=65&fontAlignY=42&desc=CYBER%20SECURITY%20%7C%20AI%20%26%20FULLSTACK%20DEV&descSize=16&descAlignY=66&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=210&color=0:07090e,50:161e31,100:00f0ff&text=RAPDING&fontColor=FFFFFF&fontSize=65&fontAlignY=42&desc=CYBER%20SECURITY%20%7C%20AI%20-%20FULLSTACK%20DEV&descSize=16&descAlignY=66&animation=fadeIn" width="100%" />
 </p>
 
 <p align="center">
