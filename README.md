@@ -1,41 +1,35 @@
-<!-- ================= GITHUB STATS ================= -->
-<h3 align="center">📊 統計 // GITHUB STATS</h3>
+<!-- ================= HEADER ================= -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=210&color=0:07090e,50:161e31,100:00f0ff&text=RAPDING&fontColor=FFFFFF&fontSize=65&fontAlignY=42&desc=CYBER%20SECURITY%20%7C%20AI%20-%20FULLSTACK%20DEV&descSize=16&descAlignY=66&animation=fadeIn" width="100%" />
+</p>
 
 <p align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=Rappbukansepuh&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rappbukansepuh&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=00F0FF&center=true&vCenter=true&width=620&lines=%E3%82%88%E3%81%86%E3%81%93%E3%81%9D+%E2%80%94+Welcome+to+My+Cyber+Workspace;Cybersecurity+%26+AI+Web+Developer;Anime+Lover+%7C+Otaku+Coder+from+Indonesia;Code.+Break.+Secure.+Build." />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Rappbukansepuh&label=PROFILE+VIEWS&color=ff2a6d&style=for-the-badge" />
 </p>
 
 ---
 
-<!-- ================= FEATURED PROJECTS ================= -->
-<h3 align="center">🚀 プロジェクト // FEATURED REPOS</h3>
+<!-- ================= ABOUT & ANIME ================= -->
+<table align="center">
+  <tr>
+    <td width="38%" align="center">
+      <a href="https://github.com/Rappbukansepuh/scrapezy.git">
+        <img src="https://github.com/Rappbukansepuh/scrapezy/blob/main/anime.jpg?raw=true" width="250" alt="Anime Vibe" />
+      </a>
+      <br />
+      <sub><i>「コードとアニメは俺の生きがい」</i></sub>
+    </td>
+    <td width="62%">
 
-<p align="center">
-  <a href="https://github.com/Rappbukansepuh/Portofolio-CyberPunk">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Rappbukansepuh&repo=Portofolio-CyberPunk&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/Rappbukansepuh/scrapezy">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Rappbukansepuh&repo=scrapezy&theme=tokyonight&hide_border=true" />
-  </a>
-</p>
-
----
-
-<!-- ================= CONNECT / SOCIAL MEDIA ================= -->
-<h3 align="center">🌐 連絡先 // CONNECT WITH ME</h3>
-
-<p align="center">
-  <a href="https://github.com/Rappbukansepuh"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://www.instagram.com/bolean_true"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://www.tiktok.com/@hack_coders"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
-</p>
-
-<p align="center">
-  <sub><i>「未来を予測する最善の方法は、それを創ることだ。」 — The best way to predict the future is to build it.</i></sub>
-</p>
-
-<!-- ================= FOOTER ================= -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,50:161e31,100:07090e&height=110&section=footer" width="100%" />
-</p>
+```javascript
+const rapding = {
+  alias: "Rappbukansepuh // ラプディン",
+  role: "Fullstack, AI & Cybersecurity Enthusiast",
+  focus: ["Web & Bot Dev", "AI Integration", "Web Security"],
+  vibe: "Anime, Lofi & Late-Night Coding",
+  motto: "Code. Break. Secure. Build."
+};
