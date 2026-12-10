@@ -33,3 +33,9 @@ const rapding = {
   vibe: "Anime, Lofi & Late-Night Coding",
   motto: "Code. Break. Secure. Build."
 };
+
+```
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,50:161e31,100:07090e&height=110&section=footer" width="100%" />
+</p>
