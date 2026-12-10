@@ -24,8 +24,7 @@
       <sub><i>「コードとアニメは俺の生きがい」</i></sub>
     </td>
     <td width="62%">
-
-```javascript
+      <pre lang="javascript">
 const rapding = {
   alias: "Rappbukansepuh // ラプディン",
   role: "Fullstack, AI & Cybersecurity Enthusiast",
@@ -33,3 +32,80 @@ const rapding = {
   vibe: "Anime, Lofi & Late-Night Coding",
   motto: "Code. Break. Secure. Build."
 };
+      </pre>
+    </td>
+  </tr>
+</table>
+
+---
+
+<!-- ================= TECH STACK ================= -->
+<h3 align="center">⚡ 技術スタック // LANGUAGES & TECH STACK</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,python,java,php,html,css,nodejs,express,nextjs,react" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=tailwind,mongodb,mysql,supabase,linux,git,github,vscode,figma,postman" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Cyber_Security-FF2A6D?style=for-the-badge&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI_Engineering-00F0FF?style=for-the-badge&logo=openai&logoColor=black" />
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OWASP-0E131F?style=for-the-badge&logo=owasp&logoColor=white" />
+</p>
+
+---
+
+<!-- ================= GITHUB STATS ================= -->
+<h3 align="center">📊 統計 // GITHUB STATS</h3>
+
+<p align="center">
+  <img height="165" src="https://streak-stats.demolab.com?user=Rappbukansepuh&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rappbukansepuh&theme=tokyonight" />
+</p>
+
+---
+
+<!-- ================= FEATURED PROJECTS ================= -->
+<h3 align="center">🚀 プロジェクト // FEATURED REPOS</h3>
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/Rappbukansepuh/Portofolio-CyberPunk">
+        <img src="https://img.shields.io/badge/⚡_Portofolio--CyberPunk-00F0FF?style=for-the-badge&logo=github&logoColor=black" />
+      </a>
+      <br />
+      <sub>Cyberdeck UI Portfolio & Security Docs</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/Rappbukansepuh/scrapezy">
+        <img src="https://img.shields.io/badge/🎌_scrapezy-FF2A6D?style=for-the-badge&logo=github&logoColor=white" />
+      </a>
+      <br />
+      <sub>Automation & Scraping Utility</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+<!-- ================= CONNECT / SOCIAL MEDIA ================= -->
+<h3 align="center">🌐 連絡先 // CONNECT WITH ME</h3>
+
+<p align="center">
+  <a href="https://github.com/Rappbukansepuh"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.instagram.com/bolean_true"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://www.tiktok.com/@hack_coders"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
+</p>
+
+<p align="center">
+  <sub><i>「未来を予測する最善の方法は、それを創ることだ。」 — The best way to predict the future is to build it.</i></sub>
+</p>
+
+<!-- ================= FOOTER GELOMBANG ================= -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,50:161e31,100:07090e&height=110&section=footer" width="100%" />
+</p>
